@@ -137,9 +137,9 @@ System Design             ███░░░░░░░░░░░ 25%
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/AshishSinghThakur07
-- LinkedIn: Add Your LinkedIn Profile
-- Portfolio: Add Your Portfolio URL
-- Email: Add Your Professional Email
+- LinkedIn: linkedin.com/in/ashishsinghbhadauriya
+- Portfolio: ashishbhadauriya.in
+- Email: as8759758@gmail.com
 
 ---
 
