@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Ashish Singh Thakur
+# Hi , I'm Ashish Singh Thakur
 
 ### 💻 Full-Stack Web Developer | CSE Student | Problem Solver
 
@@ -12,27 +12,6 @@
 
 ---
 
-## 🚀 About Me
-
-🎓 Computer Science Engineering Student
-
-💻 Passionate about Full-Stack Web Development
-
-📚 Currently Learning:
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-- System Design
-- Data Structures & Algorithms
-
-🎯 Current Goal:
-- Become a Job-Ready Full-Stack Developer
-- Build Production-Ready Applications
-- Secure a Software Development Internship
-- Contribute to Open Source
-
----
 
 ## 🛠️ Tech Stack
 
@@ -62,9 +41,7 @@
 
 ---
 
-## 📊 GitHub Statistics
 
-![](https://github-readme-stats.vercel.app/api?username=AshishSinghThakur07&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -97,11 +74,6 @@
 ### 🌶️ Spicy-Fy
 Smart Recipe Finder built using HTML, CSS, JavaScript, and TheMealDB API.
 
-### 💻 CodeVerse
-A Full-Stack Developer Platform focused on coding, learning, and collaboration.
-
-### ⛓️ Udaan
-Blockchain-Powered Loan Utilization Tracking System with AI Verification.
 
 ### 🌐 Portfolio Website
 Personal developer portfolio showcasing projects, skills, achievements, and journey.
@@ -120,34 +92,18 @@ Personal developer portfolio showcasing projects, skills, achievements, and jour
 
 ---
 
-## 📚 Currently Learning
-
-```text
-Frontend Development      ███████████░░░ 85%
-JavaScript                ███████████░░░ 85%
-React.js                  ████████░░░░░░ 65%
-Node.js                   ███████░░░░░░░ 60%
-MongoDB                   ██████░░░░░░░░ 50%
-DSA                       █████████░░░░░ 70%
-System Design             ███░░░░░░░░░░░ 25%
-```
 
 ---
 
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/AshishSinghThakur07
-- LinkedIn: linkedin.com/in/ashishsinghbhadauriya
-- Portfolio: ashishbhadauriya.in
+- LinkedIn: https://linkedin.com/in/ashishsinghbhadauriya
+- Portfolio: www.ashishbhadauriya.in
 - Email: as8759758@gmail.com
 
 ---
 
-## 💡 Favorite Quote
-
-> "Consistency beats intensity when building skills."
-
----
 
 <div align="center">
 
