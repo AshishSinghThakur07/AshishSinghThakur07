@@ -15,31 +15,12 @@
 
 ## 🛠️ Tech Stack
 
-### Frontend
+
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,git,github,vscode,postman,npm,vercel,render" />
 </p>
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
-
----
 
 
 
@@ -48,50 +29,6 @@
 ## 🔥 GitHub Streak
 
 ![](https://streak-stats.demolab.com?user=AshishSinghThakur07&theme=tokyonight&hide_border=true)
-
----
-
-## 💻 Most Used Languages
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AshishSinghThakur07&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Graph
-
-[![Ashish's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AshishSinghThakur07&theme=tokyo-night)](https://github.com/AshishSinghThakur07)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=AshishSinghThakur07&theme=tokyonight&no-frame=true&margin-w=15)
-
----
-
-## 🌟 Featured Projects
-
-### 🌶️ Spicy-Fy
-Smart Recipe Finder built using HTML, CSS, JavaScript, and TheMealDB API.
-
-
-### 🌐 Portfolio Website
-Personal developer portfolio showcasing projects, skills, achievements, and journey.
-
----
-
-## 🎯 2026 Goals
-
-- ✅ Complete Full-Stack Web Development Roadmap
-- ✅ Master React Ecosystem
-- ✅ Learn Advanced Backend Development
-- ✅ Solve 500+ DSA Problems
-- ✅ Build 5+ Production-Ready Projects
-- ✅ Contribute to Open Source
-- ✅ Secure Software Development Internship
-
----
-
 
 ---
 
